@@ -1,0 +1,12 @@
+#card{
+   background-color: transparent;
+    width: 250px;
+    transition: .2s;
+}
+#cardcitypaper{
+    cursor: pointer;
+    transition: .3s;
+}
+#cardcitypaper:hover{
+    transform: scale(1.1);
+}
